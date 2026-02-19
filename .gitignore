@@ -1,0 +1,15 @@
+# Archivos compilados
+build/
+dist/
+*.class
+
+# JARs generados (excluir por defecto, pero permitir los de lib/)
+*.jar
+!lib/*.jar
+
+# Configuración privada de NetBeans (contiene rutas absolutas del equipo local)
+nbproject/private/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
